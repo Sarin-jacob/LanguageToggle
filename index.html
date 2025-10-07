@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Toggle Example</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 2rem;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #212529;
+        }
+        /* Example styling for a custom button */
+        #my-custom-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            padding: 10px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            transition: background-color 0.3s, transform 0.2s;
+            z-index: 1000;
+        }
+        #my-custom-button:hover {
+            background-color: #0056b3;
+            transform: translateY(-1px);
+        }
+        .notranslate {
+            font-weight: bold;
+            color: #d9534f;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Welcome to the Demo Page</h1>
+        <p>This page demonstrates the functionality of the Seamless Language Toggle Script. The script uses the Google Translate to change the language of the content without reloading the page.</p>
+        
+        <p>This paragraph contains a specific word, <span class="notranslate">BrandName Inc.</span>, that should not be translated. We have marked it with the `notranslate` class to prevent Google from changing it.</p>
+        
+        <h2>How it Works</h2>
+        <p>The script automatically detects the main content of the page. When you click the toggle button, it switches between the source language (English) and the target language (Malayalam).</p>
+        
+        <p>When you switch back to English, the script restores the original, untouched text perfectly.</p>
+    </div>
+
+    <!-- This is our custom button that we will pass to the script. -->
+    <button id="my-custom-button"></button>
+
+    <!-- 
+      IMPORTANT: 
+      You need to download the 'translate-toggle.js' script and place it in the correct path.
+      For this example, we assume it's in a '/js/' folder.
+    -->
+    <script src="translate-toggle.js"></script>
+    
+    <script>
+        // --- Option B: Using a custom button (as styled above) ---
+        // Get the button element from the page
+        const myCustomButton = document.getElementById('my-custom-button');
+
+        // Initialize the script and pass our button in the configuration
+        initLanguageToggle({
+            sourceLang: 'en',
+            targetLang: 'ml',
+            sourceSymbol: 'EN',
+            targetSymbol: 'അ',
+            toggleButton: myCustomButton
+        });
+
+        /*
+        // --- Option A: Automatic Button Creation (uncomment to use) ---
+        // If you prefer the script to create its own default button,
+        // comment out the code above and uncomment the block below.
+        
+        initLanguageToggle({
+            sourceLang: 'en',
+            targetLang: 'ml',
+            sourceSymbol: 'EN',
+            targetSymbol: 'അ'
+        });
+        */
+    </script>
+
+</body>
+</html>
+
