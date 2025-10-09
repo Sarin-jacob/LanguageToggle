@@ -61,7 +61,7 @@ Add a button to your HTML and pass the element to the script.
 <button id="my-button"></button>
 
 <!-- At the bottom of your <body> -->
-//<script src="/path/to/translate-toggle.js"></script>
+<!-- <script src="/path/to/translate-toggle.js"></script> -->
 <script src="https://cdn.jsdelivr.net/gh/Sarin-jacob/LanguageToggle/translate-toggle.js"></script>
 <script>
     // Get your button element
