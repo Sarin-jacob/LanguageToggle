@@ -28,6 +28,7 @@ function initLanguageToggle(config = {}) {
             .notranslate { translate: no !important; }
             .goog-te-banner-frame, .goog-te-gadget, .skiptranslate { display: none !important; }
             .goog-text-highlight { background: none !important; box-shadow: none !important; }
+            font {background-color: transparent !important;box-shadow: none !important;}
         `;
         document.head.appendChild(style);
     }
