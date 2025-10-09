@@ -17,9 +17,10 @@ A modular, plug-and-play JavaScript solution for adding a language toggle button
 ## How to Use
 
 ### Step 1: Add the Script to Your Project
-
-Download the `translate-toggle.js` file and place it in your project's script folder (e.g., `/js/`).
-
+You can add the `traslate-toggle.js` file in two ways 
+1. Download the `translate-toggle.js` file and place it in your project's script folder (e.g., `/js/`).
+2. Fetch the file with `  <script src="https://cdn.jsdelivr.net/gh/Sarin-jacob/LanguageToggle/translate-toggle.js"></script>`
+   
 ### Step 2 (Optional): Prevent Translation on Specific Elements
 
 To ensure an element is *never* translated by Google (like a brand name or code snippet), add the class `notranslate` to it. This is a standard class that Google Translate respects.
@@ -39,7 +40,8 @@ Simply call the function with your language settings.
 You can find language codes [here](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)
 
 ```html
-<script src="/path/to/translate-toggle.js"></script>
+<!-- <script src="/path/to/translate-toggle.js"></script> -->
+<script src="https://cdn.jsdelivr.net/gh/Sarin-jacob/LanguageToggle/translate-toggle.js"></script>
 <script>
     // The script will create and style its own button.
     initLanguageToggle({
@@ -59,7 +61,8 @@ Add a button to your HTML and pass the element to the script.
 <button id="my-button"></button>
 
 <!-- At the bottom of your <body> -->
-<script src="/path/to/translate-toggle.js"></script>
+//<script src="/path/to/translate-toggle.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/Sarin-jacob/LanguageToggle/translate-toggle.js"></script>
 <script>
     // Get your button element
     const myCustomButton = document.getElementById('my-button');
